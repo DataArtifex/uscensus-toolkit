@@ -1,13 +1,14 @@
 import inspect
 import logging
-import xml.etree.ElementTree as ET
 from datetime import datetime
 from functools import cached_property
-from xml.sax.saxutils import escape
 
 import mlcroissant as mlc
 from pydantic import BaseModel, Field, computed_field
 from requests_cache import CachedSession
+
+from dartfx.utils import xml as ET
+from dartfx.utils.xml import escape
 
 from .__about__ import __version__
 

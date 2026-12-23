@@ -1,4 +1,4 @@
-import xml.etree.ElementTree as ET
+from dartfx.utils import xml as ET
 
 
 def test_dcat_json(api):
